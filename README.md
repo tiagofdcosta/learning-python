@@ -6,7 +6,6 @@ This folder contains a progressive collection of Python learning exercises and p
 
 - Python 3
 - Some projects require additional packages
-- API-based projects require their corresponding credentials
 
 Install commonly used packages with:
 
