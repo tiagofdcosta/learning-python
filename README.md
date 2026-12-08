@@ -28,7 +28,7 @@ Run scripts that use virtual environments from their project directory after act
 
 | File | Topic |
 | --- | --- |
-| [`01_print.py`](./01_basics/01_print.py) | Printing text and using basic output. |
+| [`01_print.py`]  | Printing text and using basic output. |
 | [`02_types.py`](./01_basics/02_types.py) | Python primitive types and type checking. |
 | [`03_cast.py`](./01_basics/03_cast.py) | Converting values between types. |
 | [`04_variables.py`](./01_basics/04_variables.py) | Creating and updating variables. |
