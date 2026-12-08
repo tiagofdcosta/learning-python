@@ -1,6 +1,6 @@
 # Python Learning
 
-This folder contains a progressive collection of Python learning exercises and practical examples. The material starts with variables and basic syntax, then moves through control flow, loops, regular expressions, APIs, web scraping, functions, object-oriented programming, and AI/RAG applications.
+This folder contains a progressive collection of Python learning exercises and practical examples. The material starts with variables and basic syntax, then moves through control flow, loops, regular expressions, APIs, web scraping, functions, object-oriented programming.
 
 ## Requirements
 
