@@ -94,3 +94,13 @@ Run scripts that use virtual environments from their project directory after act
 | `19_2_requests_deepseek.py` | Sending prompts to the DeepSeek API. |
 | `20_clases.py` | A basic Python class example. |
 | `20_1_classes.py` | An API wrapper implemented as a class. |
+
+## 07 - Web Scraping and Browser Automation
+
+| File | Topic |
+| --- | --- |
+| `21_basic.py` | Makes HTTP requests and uses regular expressions to inspect responses. |
+| `21_playwright.py` | Opens a browser and locates page elements with Playwright. |
+| `22_beautifull.py` | Extracts HTML content with BeautifulSoup. |
+| `22_playwright_scraping.py` | Scrapes dynamic web pages through a Playwright browser session. |
+| `23_wikiscraper.py` | A reusable URL scraper that collects and follows links with BeautifulSoup. |
